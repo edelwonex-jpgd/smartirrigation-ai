@@ -21,3 +21,8 @@ Website ini adalah **visualisasi demonstrasi**, bukan dashboard real-time. Nilai
 Website belum terhubung langsung ke perangkat Blynk. Jangan menaruh Wi-Fi password, Blynk Auth Token, atau kredensial lain di HTML/JavaScript publik. Integrasi live sebaiknya memakai perantara/backend dengan pengelolaan rahasia yang aman.
 
 Laporan juga menyatakan program yang diuji masih berfungsi untuk monitoring; integrasi kedua sensor secara bersamaan, kalibrasi, pembandingan suhu dengan termometer acuan, dan pengendalian pompa masih memerlukan pengujian/pengembangan lanjutan.
+
+
+## Publikasi dengan GitHub Pages
+
+Workflow `.github/workflows/deploy-monitoring-web.yml` disiapkan untuk memublikasikan folder ini ke GitHub Pages setiap ada perubahan pada folder `monitoring-web/`. Pada pengaturan repository, pastikan **Settings → Pages → Build and deployment → Source** menggunakan **GitHub Actions**. Setelah workflow berhasil, alamat website akan tercantum pada environment `github-pages` di tab **Actions**.
